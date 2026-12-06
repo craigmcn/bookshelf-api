@@ -11,7 +11,6 @@
       "Bash(bundle exec rubocop*)",
       "Bash(bundle exec brakeman*)",
       "Bash(bundle exec bundler-audit*)",
-      "Bash(yarn build*)",
       "Bash(git status*)",
       "Bash(git diff*)",
       "Bash(git log*)",

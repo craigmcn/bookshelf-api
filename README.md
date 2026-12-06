@@ -8,8 +8,6 @@ Built as a learning exercise to explore Rails auth/authz patterns before rebuild
 
 - **Ruby** 4.0.5 / **Rails** 8.1
 - **PostgreSQL**
-- **Bootstrap** 5 (via cssbundling-rails + esbuild)
-- **Hotwire** (Turbo + Stimulus)
 - **Clearance** — authentication
 - **Pundit** — authorization
 - **Faraday** — Open Library API integration
@@ -18,7 +16,6 @@ Built as a learning exercise to explore Rails auth/authz patterns before rebuild
 
 ```bash
 bundle install
-yarn install
 
 cp .env.example .env        # or create .env with PORT=3020
 rails db:create db:migrate db:seed
