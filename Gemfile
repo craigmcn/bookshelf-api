@@ -23,7 +23,7 @@ gem "faraday"
 gem "jbuilder"
 
 # Pagination
-gem "pagy", "~> 43.8"
+gem "pagy", "~> 43.9"
 
 # Windows does not include zoneinfo files, so bundle the tzinfo-data gem
 gem "tzinfo-data", platforms: %i[windows jruby]
